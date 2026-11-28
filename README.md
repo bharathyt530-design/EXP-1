@@ -108,7 +108,10 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-*[ Paste the KVL calculation screenshot here ]*
+<img width="1600" height="1019" alt="image" src="https://github.com/user-attachments/assets/93202373-308d-4fa5-83f5-c0f19803febf" />
+
+<img width="1321" height="418" alt="image" src="https://github.com/user-attachments/assets/4aa92165-4191-4465-846d-a34f782228b3" />
+
 
 **Figure 5:** KVL calculation
 
@@ -118,7 +121,10 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-*[ Paste the KCL calculation screenshot here ]*
+<img width="1334" height="1239" alt="image" src="https://github.com/user-attachments/assets/29f15742-3576-4691-9043-3d1c5c3844d0" />
+
+<img width="1511" height="1130" alt="image" src="https://github.com/user-attachments/assets/d69056ee-f33c-4081-b5b6-aa016959414a" />
+
 
 **Figure 6:** KCL calculation
 
